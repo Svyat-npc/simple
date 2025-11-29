@@ -1,0 +1,21 @@
+.footer{
+  font-family: "Roboto", sans-serif;
+  background-color:rgba(76, 88, 102, 1);
+}
+
+.footer__logo-wrap{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1440px;
+  height: 80px;
+  padding: 0px 165px;
+  margin: 0 auto;
+  margin-bottom: 20px;
+
+}
+
+.footer__socials{
+    display: flex;
+    gap: 30px;
+}

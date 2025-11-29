@@ -1,0 +1,148 @@
+.header__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 60px;
+  padding: 30px 165px;
+  border-bottom: 1px solid #ccc;
+  
+}
+
+.logo{
+    order: 1;
+}
+/* меню по умолчанию справа */
+.menu {
+  order: 2; /* меню идёт перед поиском */
+  display: flex;
+  gap: 20px;
+}
+
+
+
+
+.menu__list{
+    display: flex;
+    align-items: center;
+    margin-left: 300px;
+    gap: 60px;
+    color: rgba(76, 88, 102, 1);
+}
+
+.burger__menu{
+    display: none;
+}
+
+.search{
+  order: 3; /* по умолчанию справа */
+  display: flex;
+}
+.search__input {
+  width: 0;
+  opacity: 0;
+  padding: 8px 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  transition: width 0.4s ease, opacity 0.4s ease;
+}
+
+.search__input.active {
+  width: 200px;   /* ширина при раскрытии */
+  opacity: 1;
+}
+
+
+
+
+.menu__link{
+    font-size: 20px;
+    font-weight: 300;
+}
+
+
+@media (max-width:1100px){
+  .header__top {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .menu {
+    order: 3; /* меню остаётся выше */
+    width: 100%;
+    justify-content: center;
+    
+  }
+  .logo{
+    order: 1;
+  }
+  .menu__list{
+    padding-top: 30px;
+    margin-left: 0px;
+    gap: 110px;
+
+  }
+
+  .search {
+    order: 2; /* поиск переносим вниз */
+  }
+}
+
+
+@media (max-width:768px){
+    .header__top{
+        padding:10px 40px;
+    }
+    .menu__list{
+        padding: 0px 30px;
+    }
+}
+
+
+
+@media (max-width:578px){
+    .header__top {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    padding: 0px 0px;
+  }
+
+  .menu {
+    order: 2; /* меню остаётся выше */
+    width: 25%;
+    justify-content: center;
+    
+  }
+  .logo{
+    order: 1;
+  }
+  .menu__list{
+    display: none;
+    flex-direction: column;
+    height: 100vh;
+    width: 100%;
+    background:#ccc;
+    position: absolute;
+    top: 60px;
+    align-items: center;
+    justify-content: center;
+  }
+  .burger__menu{
+   display: block;
+  font-size: 24px;
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  }
+
+  .menu__list.show{
+    display: flex;
+
+  }
+
+  .search {
+    order: 3; /* поиск переносим вниз */
+  }
+}
